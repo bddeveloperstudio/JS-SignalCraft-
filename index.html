@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS SignalCraft</title>
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <span class="hex">JS</span>
+      <div><b>JS SignalCraft</b><small>জে এস সিগন্যালক্রাফট</small></div>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#signals">Nodes</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <div id="noticeBar" class="notice" style="display:none;">
+    <span>NOTICE</span>
+    <p id="noticeText"></p>
+  </div>
+
+  <section class="hero">
+    <h1>Empowering Innovation with Signal &amp; Software Solutions</h1>
+    <p>Signal processing, embedded systems, and web applications by <b>Zakir</b>.</p>
+    <a href="#projects" class="btn">Explore Projects</a>
+  </section>
+
+  <section class="stats">
+    <div><b id="stProj">150+</b><span>Projects</span></div>
+    <div><b id="stCli">50+</b><span>Clients</span></div>
+    <div><b id="stUp">99.9%</b><span>Uptime</span></div>
+    <div><b>24/7</b><span>Support</span></div>
+  </section>
+
+  <main class="wrap">
+    <h2 id="services">Our Services</h2>
+    <div class="grid3" id="srvGrid"></div>
+
+    <h2 id="projects">Company Projects</h2>
+    <div class="filters" id="catBar">
+      <button data-c="All" class="active">All</button>
+      <button data-c="Web App">Web App</button>
+      <button data-c="Utility Tool">Utility Tool</button>
+      <button data-c="Signal / IoT">Signal / IoT</button>
+    </div>
+    <div class="grid3" id="projGrid"></div>
+
+    <h2 id="signals">Active Signals</h2>
+    <div class="grid3" id="sigGrid"></div>
+  </main>
+
+  <footer id="contact">&copy; 2026 JS SignalCraft (Owner: Zakir) &bull; contact@jssignalcraft.com</footer>
+  <script type="module" src="site.js"></script>
+</body>
+</html>
