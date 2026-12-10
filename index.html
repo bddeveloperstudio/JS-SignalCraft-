@@ -1,61 +1,166 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JS SignalCraft</title>
-  <link rel="stylesheet" href="site.css" />
+  <title>JS SignalCraft — জে এস সিগন্যালক্রাফট</title>
+  <link rel="stylesheet" href="company.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="brand">
-      <span class="hex">JS</span>
-      <div><b>JS SignalCraft</b><small>জে এস সিগন্যালক্রাফট</small></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand-box">
+        <div class="brand-hex">JS</div>
+        <div>
+          <strong>JS SignalCraft</strong>
+          <span>জে এস সিগন্যালক্রাফট</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">About</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#projects">Projects</a>
+        <a href="#ai-preview">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn-orange">Get a Quote</a>
     </div>
-    <nav>
-      <a href="#services">Services</a>
-      <a href="#projects">Projects</a>
-      <a href="#signals">Nodes</a>
-      <a href="#contact" class="btn">Contact</a>
-    </nav>
   </header>
 
-  <div id="noticeBar" class="notice" style="display:none;">
-    <span>NOTICE</span>
-    <p id="noticeText"></p>
-  </div>
+  <section id="home" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>Empowering Innovation with<br /><span>Signal &amp; Software Solutions</span></h1>
+        <p>We build cutting-edge signal processing, embedded systems, and web applications to power the future.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-orange">→ Get Started</a>
+          <a href="#services" class="btn-outline">Our Services</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ ISO Certified</span>
+          <span>✓ Secure &amp; Reliable</span>
+          <span>⚙ 24/7 Expert Support</span>
+        </div>
+      </div>
 
-  <section class="hero">
-    <h1>Empowering Innovation with Signal &amp; Software Solutions</h1>
-    <p>Signal processing, embedded systems, and web applications by <b>Zakir</b>.</p>
-    <a href="#projects" class="btn">Explore Projects</a>
-  </section>
-
-  <section class="stats">
-    <div><b id="stProj">150+</b><span>Projects</span></div>
-    <div><b id="stCli">50+</b><span>Clients</span></div>
-    <div><b id="stUp">99.9%</b><span>Uptime</span></div>
-    <div><b>24/7</b><span>Support</span></div>
-  </section>
-
-  <main class="wrap">
-    <h2 id="services">Our Services</h2>
-    <div class="grid3" id="srvGrid"></div>
-
-    <h2 id="projects">Company Projects</h2>
-    <div class="filters" id="catBar">
-      <button data-c="All" class="active">All</button>
-      <button data-c="Web App">Web App</button>
-      <button data-c="Utility Tool">Utility Tool</button>
-      <button data-c="Signal / IoT">Signal / IoT</button>
+      <div class="laptop-stage" aria-label="JS SignalCraft Laptop Display">
+        <div class="laptop-body">
+          <div class="laptop-bezel">
+            <div class="laptop-screen">
+              <div class="mini-topbar">
+                <span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span>
+                <small>signalcraft.live/core</small>
+              </div>
+              <div class="mini-grid">
+                <div class="mini-card">
+                  <small>SIGNAL STREAM</small>
+                  <strong>+42.8 dB</strong>
+                  <div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="mini-card">
+                  <small>SYSTEM SYNC</small>
+                  <strong>99.94%</strong>
+                  <div class="spark-line"></div>
+                </div>
+              </div>
+              <div class="circuit-strip">
+                <span>SIGNAL CORE</span>
+                <span>EMBEDDED IO</span>
+                <span>CLOUD HUB</span>
+              </div>
+            </div>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+      </div>
     </div>
-    <div class="grid3" id="projGrid"></div>
+  </section>
 
-    <h2 id="signals">Active Signals</h2>
-    <div class="grid3" id="sigGrid"></div>
-  </main>
+  <section class="stats-strip">
+    <div class="container stats-grid">
+      <div class="stat-item"><strong id="statProjects">150+</strong><span>Projects Completed</span></div>
+      <div class="stat-item"><strong>50+</strong><span>Happy Clients</span></div>
+      <div class="stat-item"><strong>99.9%</strong><span>Uptime</span></div>
+      <div class="stat-item"><strong>24/7</strong><span>Support</span></div>
+    </div>
+  </section>
 
-  <footer id="contact">&copy; 2026 JS SignalCraft (Owner: Zakir) &bull; contact@jssignalcraft.com</footer>
-  <script type="module" src="site.js"></script>
+  <section id="services" class="section-dark">
+    <div class="container">
+      <h2 class="sec-title">Our Services</h2>
+      <p class="sec-sub">Innovative solutions tailored to your technology needs</p>
+
+      <div class="services-3">
+        <article class="service-card">
+          <div class="ico-box">〜</div>
+          <h3>Signal Processing</h3>
+          <p>Advanced signal analysis, filtering, and optimization for communications and radar systems.</p>
+        </article>
+        <article class="service-card">
+          <div class="ico-box">▣</div>
+          <h3>Embedded Systems</h3>
+          <p>Custom embedded solutions for IoT devices, automation, and real-time control systems.</p>
+        </article>
+        <article class="service-card">
+          <div class="ico-box">◎</div>
+          <h3>Web Development</h3>
+          <p>Responsive, scalable web applications built with modern technologies for your business.</p>
+        </article>
+      </div>
+
+      <div class="features-3">
+        <div class="feat-item">
+          <span class="feat-ico">⌖</span>
+          <div><h4>Precision Engineering</h4><p>Accurate, reliable, and high-quality engineering solutions</p></div>
+        </div>
+        <div class="feat-item">
+          <span class="feat-ico">✦</span>
+          <div><h4>Scalable Solutions</h4><p>Designed to grow with your business needs</p></div>
+        </div>
+        <div class="feat-item">
+          <span class="feat-ico">◈</span>
+          <div><h4>Trusted Experts</h4><p>Experienced engineers and developers you can rely on</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section-projects">
+    <div class="container">
+      <div class="projects-head">
+        <div>
+          <h2 class="sec-title">Connected Projects</h2>
+          <p class="sec-sub">অ্যাডমিন প্যানেল থেকে সংযুক্ত ও প্রকাশিত প্রজেক্টসমূহ</p>
+        </div>
+        <div class="filter-pills" id="projectFilters">
+          <button class="pill active" data-filter="all">All</button>
+          <button class="pill" data-filter="active">Active</button>
+          <button class="pill" data-filter="maintenance">Maintenance</button>
+        </div>
+      </div>
+      <div id="companyProjectsGrid" class="projects-grid"></div>
+      <div id="ai-preview" class="ai-promo-strip">
+        <div>
+          <strong>Future Plan: AI Website &amp; Design Studio</strong>
+          <p>আইডিয়া ও ডিজাইন প্রিসেট থেকে ওয়েবসাইট কোড তৈরি ও সার্ভার API যুক্ত করার প্রস্তুতি।</p>
+        </div>
+        <a href="ai-site-template.html" class="btn-orange">Open AI Studio</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 JS SignalCraft. All Rights Reserved.</span>
+      <span>Privacy Policy | Terms of Service | contact@jssignalcraft.com</span>
+    </div>
+  </footer>
+
+  <script type="module" src="company.js"></script>
+  <script type="module" src="jssc-connector.js" data-site-id="js-signalcraft-main"></script>
 </body>
 </html>
