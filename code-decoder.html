@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Code Decoder — JS SignalCraft</title>
+  <link rel="stylesheet" href="styles/theme.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html"><span id="site-name">JS SignalCraft</span></a>
+      <nav class="nav-menu">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="voice-analyzer.html">Voice Analyzer</a>
+        <a class="nav-link active" href="code-decoder.html">Code Decoder</a>
+        <a class="nav-link" href="ip-locator.html">IP Locator</a>
+        <span id="dynamic-nav-links" style="display:contents;"></span>
+        <a class="nav-link" href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+  <div id="announcement" class="banner"></div>
+  <main class="container">
+    <div id="tool-gate"></div>
+    <section id="tool-workspace" style="display:none;">
+      <div class="hero">
+        <span class="badge">SECURITY LAB</span>
+        <h1 id="tool-heading">Code Decoder</h1>
+        <p>Decode & inspect Base64, URL, Hex, Binary, and JSON in your browser.</p>
+      </div>
+      <div class="card">
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+          <select id="decode-mode" style="max-width:230px;">
+            <option value="base64-decode">Base64 Decode</option>
+            <option value="base64-encode">Base64 Encode</option>
+            <option value="url-decode">URL Decode</option>
+            <option value="url-encode">URL Encode</option>
+            <option value="hex-decode">Hex to UTF-8</option>
+            <option value="binary-decode">Binary to UTF-8</option>
+            <option value="json-pretty">JSON Format</option>
+          </select>
+          <button id="run-decode-btn" class="btn">Run</button>
+          <button id="copy-decode-btn" class="btn secondary">Copy</button>
+        </div>
+        <textarea id="decoder-input" rows="7" placeholder="Paste input here..."></textarea>
+        <h3 style="margin-top:16px;">Output</h3>
+        <textarea id="decoder-output" rows="7" readonly></textarea>
+        <p id="decoder-status" style="color:var(--muted);"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <span id="owner-note">JS SignalCraft</span>
+      <a id="contact-email" href="mailto:mdzakir2007zakir@gmail.com">mdzakir2007zakir@gmail.com</a>
+      <div>
+        <a href="#" data-legal="privacy">Privacy Policy</a> ·
+        <a href="#" data-legal="terms">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+  <div id="legal-modal" class="legal-modal"><div class="legal-box"><h3 id="legal-title"></h3><p id="legal-body"></p><button id="legal-close-btn" class="btn">Close</button></div></div>
+  <script type="module" src="js/code-decoder.js"></script>
+</body>
+</html>
