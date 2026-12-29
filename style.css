@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: #070b14;
+    color: #e2e8f0;
+    line-height: 1.6;
+    background-image: 
+        radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.1), transparent 40%);
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(11, 17, 32, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 229, 255, 0.18);
+    padding: 16px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #00e5ff, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 12px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #00e5ff;
+    border-color: rgba(0, 229, 255, 0.6);
+    background: rgba(0, 229, 255, 0.08);
+}
+
+/* Main Container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px 18px 50px;
+}
+
+/* Hero Card */
+.hero-card {
+    background: linear-gradient(145deg, rgba(16, 28, 48, 0.9), rgba(22, 19, 44, 0.9));
+    border: 1px solid rgba(0, 229, 255, 0.28);
+    border-radius: 22px;
+    padding: 32px 24px;
+    margin-bottom: 36px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(0, 229, 255, 0.14);
+    color: #00e5ff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    border: 1px solid rgba(0, 229, 255, 0.3);
+}
+
+.hero-card h1 {
+    font-size: 1.9rem;
+    color: #f8fafc;
+    margin-bottom: 12px;
+    line-height: 1.25;
+}
+
+.hero-card p {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-bottom: 22px;
+}
+
+.hero-card p strong {
+    color: #e2e8f0;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn-primary, .btn-secondary {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #00e5ff, #3b82f6);
+    color: #060a14;
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.06);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.btn-primary:active, .btn-secondary:active {
+    transform: scale(0.97);
+}
+
+/* Sections & Cards */
+.section-block {
+    margin-bottom: 36px;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    color: #f1f5f9;
+    margin-bottom: 16px;
+    padding-left: 12px;
+    border-left: 4px solid #00e5ff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 16px;
+    padding: 20px;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+    border-color: rgba(0, 229, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+.card-tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #a78bfa;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    color: #f8fafc;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 0.88rem;
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+.card-link {
+    display: inline-block;
+    color: #00e5ff;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 28px 18px;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+    background: rgba(10, 15, 28, 0.9);
+    font-size: 0.88rem;
+    color: #94a3b8;
+}
+
+.footer a {
+    color: #00e5ff;
+    text-decoration: none;
+}
+
+.contact-text {
+    margin: 6px 0 12px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
