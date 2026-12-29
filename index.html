@@ -1,73 +1,80 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>JS SignalCraft</title>
-  <link rel="stylesheet" href="styles/theme.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="sitePageTitle">JS SignalCraft | Official Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Dynamic AdSense Container -->
+    <div id="adsenseHeaderSlot"></div>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="index.html">
-        <img id="site-logo" alt="Logo" style="display:none" />
-        <span id="site-name">JS SignalCraft</span>
-      </a>
-      <nav id="main-nav" class="nav-menu">
-        <a class="nav-link active" href="index.html">Home</a>
-        <a class="nav-link" href="voice-analyzer.html">Voice Analyzer</a>
-        <a class="nav-link" href="code-decoder.html">Code Decoder</a>
-        <a class="nav-link" href="ip-locator.html">IP Locator</a>
-        <span id="dynamic-nav-links" style="display:contents;"></span>
-        <a class="nav-link" href="admin.html">Admin</a>
-      </nav>
-    </div>
-  </header>
 
-  <div id="announcement" class="banner"></div>
+    <header class="navbar">
+        <div class="brand-wrap">
+            <img id="siteLogoImg" src="" alt="Logo" class="brand-logo" style="display:none;">
+            <div class="logo" id="siteBrandName">JS SignalCraft</div>
+        </div>
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">Home</a>
+            <a href="#tools">Voice Analyzer</a>
+            <a href="#tools">Code Decoder</a>
+            <a href="#tools">IP Locator</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-  <main class="container" id="portal-main">
-    <section class="hero">
-      <span class="badge">JS SIGNALCRAFT SUITE</span>
-      <h1 id="hero-title">JS SignalCraft Platform</h1>
-      <p id="hero-sub">Owned tools, admin-created pages, connected sites, and live telemetry by Zakir.</p>
-    </section>
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="home" class="hero-card">
+            <span class="badge" id="heroBadge">JS SIGNALCRAFT SUITE</span>
+            <h1 id="heroTitle">JS SignalCraft Platform</h1>
+            <p id="heroSubtitle">Owned core tools, featured pages, connected websites, and live web utilities crafted by <strong>Zakir</strong>.</p>
+            <div class="hero-actions">
+                <a href="#tools" class="btn-primary">Explore Tools</a>
+                <a href="#sites" class="btn-secondary">Connected Sites</a>
+            </div>
+        </section>
 
-    <div class="section-title">
-      <h2>Owned Core Tools</h2>
-    </div>
-    <section id="owned-tools-grid" class="grid"></section>
+        <!-- Owned Core Tools -->
+        <section id="tools" class="section-block">
+            <h2 class="section-title">Owned Core Tools</h2>
+            <div class="grid" id="coreToolsGrid">
+                <p class="loading-text">Loading tools...</p>
+            </div>
+        </section>
 
-    <div class="section-title">
-      <h2>Admin-Created Pages</h2>
-    </div>
-    <section id="custom-pages-grid" class="grid"></section>
+        <!-- Featured Pages -->
+        <section id="pages" class="section-block">
+            <h2 class="section-title">Featured Pages</h2>
+            <div class="grid" id="featuredPagesGrid">
+                <p class="loading-text">Loading pages...</p>
+            </div>
+        </section>
 
-    <div class="section-title">
-      <h2>Connected Websites</h2>
-    </div>
-    <section id="connected-sites-grid" class="grid"></section>
-  </main>
+        <!-- Connected Websites -->
+        <section id="sites" class="section-block">
+            <h2 class="section-title">Connected Websites</h2>
+            <div class="grid" id="connectedSitesGrid">
+                <p class="loading-text">Loading connected sites...</p>
+            </div>
+        </section>
+    </main>
 
-  <footer class="footer">
-    <div class="footer-inner">
-      <span id="owner-note">JS SignalCraft</span>
-      <a id="contact-email" href="mailto:mdzakir2007zakir@gmail.com">mdzakir2007zakir@gmail.com</a>
-      <div>
-        <a href="#" data-legal="privacy">Privacy Policy</a> ·
-        <a href="#" data-legal="terms">Terms of Service</a>
-      </div>
-    </div>
-  </footer>
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <p class="owner-text">© 2026 <strong id="footerBrandName">JS SignalCraft</strong> — Owned & Developed by <strong>Zakir</strong>.</p>
+        <p class="contact-text">Contact: <a id="footerContactEmail" href="mailto:mdzakir2007zakir@gmail.com">mdzakir2007zakir@gmail.com</a></p>
+        <div class="footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <span>•</span>
+            <a href="terms.html">Terms of Service</a>
+        </div>
+    </footer>
 
-  <div id="legal-modal" class="legal-modal" aria-hidden="true">
-    <div class="legal-box">
-      <h3 id="legal-title" style="margin-top:0;">Legal</h3>
-      <p id="legal-body" style="color:var(--muted);line-height:1.65;"></p>
-      <button id="legal-close-btn" class="btn">Close</button>
-    </div>
-  </div>
-
-  <script type="module" src="js/main.js"></script>
+    <!-- Firebase SDK v9+ Compat (মোবাইলে সহজে কপি-পেস্ট ও রান করার জন্য) -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
