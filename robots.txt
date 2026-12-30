@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bddeveloperstudio.github.io/JS-SignalCraft-/sitemap.xml
