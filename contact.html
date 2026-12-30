@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - SignalCraft</title>
+<link rel="stylesheet" href="style.css">
+<style>.page{max-width:700px;margin:90px auto;padding:20px}.page h1{font-size:32px;margin-bottom:15px}.page p{color:#94a3b8;line-height:1.8}.form{background:#0a1226;border:1px solid #1e293b;border-radius:12px;padding:20px;margin-top:20px}.form input,.form textarea{width:100%;background:#020617;border:1px solid #1e293b;border-radius:8px;color:#fff;padding:12px;margin-bottom:12px;outline:none;font-size:15px}.form button{background:linear-gradient(90deg,#00e5ff,#00ff88);border:none;padding:12px 25px;border-radius:8px;font-weight:900;cursor:pointer}.info{background:#0a1226;border:1px solid #00e5ff33;border-radius:12px;padding:18px;margin-top:20px;color:#94a3b8;line-height:1.8}</style>
+</head>
+<body>
+<header><div class="logo"><span class="logo-icon">S</span> SIGNAL<span>CRAFT</span><small>CYBERSECURITY TOOLS</small></div><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav></header>
+<div class="page">
+<h1>Contact Us</h1>
+<p>Have a question, suggestion, or found a bug in our tools? We would love to hear from you! Fill the form below or email us directly.</p>
+<div class="form">
+<input id="name" type="text" placeholder="Your Name">
+<input id="email" type="email" placeholder="Your Email">
+<input id="subject" type="text" placeholder="Subject - e.g. Tool Not Working, AdSense, Business">
+<textarea id="msg" rows="5" placeholder="Your Message..."></textarea>
+<button onclick="sendMsg()">Send Message →</button>
+<p id="sentMsg" style="color:#00ff88;margin-top:10px;display:none">✅ Message ready! Please send via email below!</p>
+</div>
+<div class="info">
+<b style="color:#fff">SignalCraft Company</b><br>
+📧 Email: jsakir21@gmail.com<br>
+🌐 Website: https://bddeveloperstudio.github.io/JS-SignalCraft-/<br>
+📍 Location: Satnala, Rangpur Division, Bangladesh<br>
+⏰ Reply Time: Within 24-48 Hours<br>
+👑 Owner: Zakir Hussain
+</div>
+<p><a href="index.html">← Back to Home</a></p>
+</div>
+<footer><div>© 2026 SignalCraft.</div><div><a href="privacy.html">Privacy</a> • <a href="terms.html">Terms</a> • <a href="contact.html">Contact</a></div></footer>
+<script>
+function sendMsg(){
+  let n=document.getElementById("name").value;
+  let e=document.getElementById("email").value;
+  let s=document.getElementById("subject").value;
+  let m=document.getElementById("msg").value;
+  if(!n||!e||!m){ alert("Please fill Name, Email and Message!"); return; }
+  let body="Name: "+n+"%0D%0AEmail: "+e+"%0D%0ASubject: "+s+"%0D%0AMessage: "+m;
+  window.location.href="mailto:jsakir21@gmail.com?subject="+encodeURIComponent("SignalCraft Contact - "+s)+"&body="+body;
+  document.getElementById("sentMsg").style.display="block";
+}
+</script>
+</body>
+</html>
